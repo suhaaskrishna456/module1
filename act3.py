@@ -1,10 +1,6 @@
-C="suhaas krishna"
-print(type(C))
-print(type(C))
-print(type(C))
-D=True
-E=False
-print(type(D))
-print(type(E))
-print(C.lower())
-print(C.upper())
+a=int(input("enter the first no"))
+b=int(input("enter the second no"))
+if a>b:
+    print("a is greater than b")
+else:
+    print("b is greater than a")
